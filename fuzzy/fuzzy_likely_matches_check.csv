@@ -1,0 +1,14 @@
+﻿only_index,only_spanish,only_thai,only_norm,best_match_norm,best_match_spanish,best_match_thai,best_match_new_class,best_match_status,score,match_pos,master_orig_idx,action,final_new_class
+53,Élit historia breves : Patrick,เล่ห์ร้ายเกมไฮโซ ฉบับสั้น : แพทริค,elit historia breves patrick,elite historia breves patrick,Élite historia breves : Patrick,เล่ห์ร้ายเกมไฮโซ ฉบับสั้น : แพทริค,mixed,labeled,98.24561404,67,67,accept,best_match_new_class
+29,Distancia de rescate,ฟีเวอร์ ดรีม,distancia de rescate,distancia de rescata,Distancia de rescata,ฟีเวอร์ดรีม,transliteration,labeled,95,12,12,accept,best_match_new_class
+4,Malasaña 32 / 32 Malasana street,32 มาลาซานญ่า ย่านผีอยู่,malasana 32 32 malasana street,malasana 32,Malasaña 32,32 มาลาซานญ่า ย่านผีอยู่,transliteration,labeled,90,36,36,accept,best_match_new_class
+13,Camarón revolution,คามารอนผู้พลิกวงการ,camaron revolution,amar,Amar,รัก...หัวใจบริสุทธิ์,translation,labeled,90,4,4,accept,best_match_new_class
+70,La casa de las flores : La película,บ้านดอกไม้ เดอะ มูฟวี่,la casa de las flores la pelicula,la casa de las flores,La casa de las flores,บ้านดอกไม้,translation,labeled,90,77,77,accept,best_match_new_class
+90,Los Ladrones : La verdadera historia del robo del siglo,Bank Robbers : ปล้นใหญ่ครั้งสุดท้าย,los ladrones la verdadera historia del robo del siglo,el robo del siglo,El robo del Siglo,บันทึกอาชญากรรม : ปล้นแห่งศตวรรษ,translation,labeled,90,63,63,accept,best_match_new_class
+87,Leal : Solo hay una forma de vivir / The last runway,หน่วยกล้าล่าทรชน,leal solo hay una forma de vivir the last runway,leal solo hay una forma de vivir,Leal : Solo hay una forma de vivir,หน่วยกล้าล่าทรชน,recreation,labeled,90,34,34,accept,best_match_new_class
+105,Que baje Dios y lo vea / Holy goalie,โฮลี่ โกลลี่,que baje dios y lo vea holy goalie,que baje dios y lo vea,Que baje dios y lo vea,โฮลี่ โกลลี่,transliteration,labeled,90,41,41,accept,best_match_new_class
+112,Solo,โซโล่ สู้เฮือกสุดท้าย,solo,leal solo hay una forma de vivir,Leal : Solo hay una forma de vivir,หน่วยกล้าล่าทรชน,recreation,labeled,90,34,34,modify,transliteration
+133,Crazy About Her / Loco por ella,บ้า..ก็บ้ารัก,crazy about her loco por ella,loco por ella,Loco por Ella,บ้า...ก็บ้ารัก,mixed,labeled,90,35,35,accept,best_match_new_class
+95,Nuestros Amantes / Ourlovers,คู่รักเฉพาะกิจ,nuestros amantes ourlovers,nuestros amantes,Nuestros amantes,คู่รักเฉพาะกิจ,mixed,labeled,90,38,38,accept,best_match_new_class
+76,La hora final / The last hour,ปฏิบัติการล่ากองโจรกบฏ,la hora final the last hour,la hora final,La hora final,ปฏิบัติการล่ากองโจรกบฏ,recreation,labeled,90,29,29,accept,best_match_new_class
+71,La casa de papel : De Tokio a Berlín,ทรชนคนปล้นโลก : จากโตเกียวสู่เบอร์ลิน,la casa de papel de tokio a berlin,la casa de papel,La casa de papel,ทรชนคนปล้นโลก,recreation,labeled,90,78,78,accept,best_match_new_class
